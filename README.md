@@ -1,1 +1,1 @@
-Code from a group project for a data analysis course. This code is from my section of the group project. The first file contains code for implementing SVD and SMOTE augmentation. The second file contains code for implementing DBSCAN and Spectral Clustering
+Code from a group project for a data analysis course. This code is from my section of the group project. The first phase contains code for implementing SVD and SMOTE augmentation. The second phase contains code for implementing DBSCAN and Spectral Clustering
